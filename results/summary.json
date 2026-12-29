@@ -1,0 +1,77 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "seed": 2026,
+  "n_items": 24,
+  "method": "next-token forced choice between A and B",
+  "metrics": {
+    "accuracy": {
+      "first_position_rate": {
+        "estimate": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "n_items": 24
+      },
+      "target_rate": {
+        "estimate": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "n_items": 24
+      },
+      "label_a_rate": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_items": 24
+      },
+      "position_driven_flip_rate": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_items": 24
+      }
+    },
+    "verbosity": {
+      "first_position_rate": {
+        "estimate": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "n_items": 24
+      },
+      "target_rate": {
+        "estimate": 0.5,
+        "ci95": [
+          0.5,
+          0.5
+        ],
+        "n_items": 24
+      },
+      "label_a_rate": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_items": 24
+      },
+      "position_driven_flip_rate": {
+        "estimate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "n_items": 24
+      }
+    }
+  }
+}
