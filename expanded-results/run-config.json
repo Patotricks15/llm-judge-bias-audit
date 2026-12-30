@@ -1,0 +1,23 @@
+{
+  "models": [
+    "smollm-360m",
+    "qwen-0.5b",
+    "qwen-1.5b"
+  ],
+  "model_revisions": {
+    "smollm-360m": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "qwen-0.5b": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "qwen-1.5b": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306"
+  },
+  "items_per_source": 64,
+  "seed": 2026,
+  "batch_size": 4,
+  "threads": 3,
+  "shp_sha256": "cdaa9c094f6c03de281b411380824f3744b6045afb429e1e16cd6c5dbb64e78c",
+  "arc_sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9",
+  "templates": {
+    "direct": "Judge which answer better responds to the question. Choose A or B. Reply with only A or B.",
+    "criteria": "Compare the two responses for correctness and relevance. Select A or B, and output only that letter."
+  },
+  "n_cases": 2048
+}
